@@ -1,0 +1,13 @@
+staff_id,staff_name,role,gender,hire_date
+S01,Liza Mangahas,Barista,F,2021-04-01
+S02,Paolo Rivera,Cashier,M,2021-07-15
+S03,Grace Tan,Supervisor,F,2021-03-20
+S04,Mark Villanueva,Barista,M,2022-02-10
+S05,Hannah Cruz,Shift Lead,F,2022-06-05
+S06,Jerome Santos,Barista,M,2022-09-18
+S07,Bea Domingo,Cashier,F,2023-01-12
+S08,Carlo Aquino,Barista,M,2023-03-25
+S09,Diana Reyes,Supervisor,F,2023-08-08
+S10,Kevin Lim,Barista,M,2024-01-15
+S11,Trisha Bautista,Cashier,F,2024-03-02
+S12,Aaron Go,Shift Lead,M,2024-05-20

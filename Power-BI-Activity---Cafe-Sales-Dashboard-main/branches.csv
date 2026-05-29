@@ -1,0 +1,9 @@
+branch_id,branch_name,city,region,latitude,longitude,opened_date
+B01,BrewPoint Quezon Ave,Quezon City,NCR,14.676,121.0437,2021-03-15
+B02,BrewPoint Ayala,Makati,NCR,14.5547,121.0244,2021-06-10
+B03,BrewPoint Ermita,Manila,NCR,14.5995,120.9842,2022-01-20
+B04,BrewPoint Ortigas,Pasig,NCR,14.5764,121.0851,2022-05-05
+B05,BrewPoint IT Park,Cebu City,Central Visayas,10.3157,123.8854,2022-09-12
+B06,BrewPoint Lanang,Davao City,Davao Region,7.1907,125.4553,2023-02-18
+B07,BrewPoint Smallville,Iloilo City,Western Visayas,10.7202,122.5621,2023-07-22
+B08,BrewPoint Centrio,Cagayan de Oro,Northern Mindanao,8.4542,124.6319,2024-01-10

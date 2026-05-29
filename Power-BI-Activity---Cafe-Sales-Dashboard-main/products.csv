@@ -1,0 +1,16 @@
+product_id,product_name,category,price
+P01,Americano,Coffee,120
+P02,Cappuccino,Coffee,150
+P03,Cafe Latte,Coffee,160
+P04,Caramel Macchiato,Coffee,175
+P05,Espresso,Coffee,100
+P06,Hot Chocolate,Non-Coffee,140
+P07,Strawberry Smoothie,Non-Coffee,165
+P08,Matcha Latte,Non-Coffee,170
+P09,Hot Green Tea,Tea,110
+P10,Milk Tea Classic,Tea,130
+P11,Butter Croissant,Pastry,95
+P12,Chocolate Muffin,Pastry,105
+P13,Cinnamon Roll,Pastry,115
+P14,Ham & Cheese Sandwich,Snack,145
+P15,Tuna Pie,Snack,90
